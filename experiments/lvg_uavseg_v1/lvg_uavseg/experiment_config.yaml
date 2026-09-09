@@ -1,0 +1,35 @@
+project_name: LVG-UAVSeg
+experiment_name: lvg_uavseg_full
+seed: 42
+
+dataset:
+  root: dataset/raw/semantic_drone_dataset/training_set
+  class_csv: dataset/raw/semantic_drone_dataset/training_set/gt/semantic/class_dict.csv
+  train_split: dataset/splits/train.txt
+  val_split: dataset/splits/val.txt
+  test_split: dataset/splits/test.txt
+  num_classes: 24
+  image_size: 512
+  ignore_index: 255
+
+model:
+  visual_model_path: models/segformer_b0_24class_init
+  text_model_path: models/clip_text_vit_b32
+  local_files_only: true
+  fusion_dropout: 0.1
+
+training:
+  epochs: 50
+  batch_size: 32
+  num_workers: 4
+  visual_learning_rate: 0.00003
+  fusion_learning_rate: 0.00010
+  weight_decay: 0.01
+  mixed_precision: true
+  gradient_clip_norm: 1.0
+  checkpoint_interval: 1
+
+output:
+  checkpoint_dir: checkpoints/lvg_uavseg
+  log_dir: logs/lvg_uavseg
+  result_dir: results/lvg_uavseg

@@ -1,0 +1,30 @@
+project_name: LVG-UAVSeg
+experiment_name: segformer_b0_baseline
+seed: 42
+
+dataset:
+  root: dataset/raw/semantic_drone_dataset/training_set
+  train_split: dataset/splits/train.txt
+  val_split: dataset/splits/val.txt
+  test_split: dataset/splits/test.txt
+  num_classes: 24
+  image_size: 512
+  ignore_index: 255
+
+model:
+  name: models/segformer_b0_24class_init
+  pretrained: true
+
+training:
+  epochs: 50
+  batch_size: 8
+  learning_rate: 0.00006
+  weight_decay: 0.01
+  num_workers: 4
+  mixed_precision: true
+  checkpoint_interval: 1
+
+output:
+  checkpoint_dir: checkpoints/segformer_b0_baseline
+  log_dir: logs/segformer_b0_baseline
+  result_dir: results/segformer_b0_baseline

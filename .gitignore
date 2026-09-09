@@ -1,0 +1,16 @@
+dataset/raw/
+checkpoints/
+models/
+logs/
+results/
+final_packages/
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.ckpt
+*.bin
+.env
+.venv/
+dataset/archive.zip
+*.log
