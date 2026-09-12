@@ -558,7 +558,7 @@ The final publication information will be added after publication.
 ```bibtex
 @inproceedings{lvg_uavseg2026,
   title  = {LVG-UAVSeg: Lightweight Vision--Language Guidance for UAV Semantic Segmentation},
-  author = {Odgarig, Bayarkhuu and Arafat, Yeasin and Al-Dhaibi, Ammar Mohammed Abdullah and Joao, Andre Tomas},
+  author = {Odgarig, Bayarkhuu, Yeasin Arafat, Al-Dhaibi Ammar Mohammed Abdullah, and Joao Andre Tomas},
   year   = {2026},
   note   = {Publication details to be updated}
 }
