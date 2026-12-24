@@ -1,6 +1,12 @@
 # LVG-UAVSeg
 
+[![IEEE Xplore](https://img.shields.io/badge/IEEE-Xplore-00629B)](https://ieeexplore.ieee.org/document/11769228)
+[![DOI](https://img.shields.io/badge/DOI-10.1109%2FICCWAMTIP72078.2026.11769228-blue)](https://doi.org/10.1109/ICCWAMTIP72078.2026.11769228)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Official implementation of **LVG-UAVSeg: Lightweight Vision–Language Guidance for UAV Semantic Segmentation**.
+
+Published in **IEEE ICCWAMTIP 2026** | [Paper](https://ieeexplore.ieee.org/document/11769228) | [DOI](https://doi.org/10.1109/ICCWAMTIP72078.2026.11769228)
 
 LVG-UAVSeg is a lightweight semantic-segmentation framework for UAV imagery. It extends **SegFormer-B0** with frozen **CLIP-derived class embeddings** and introduces two semantic-guidance paths:
 
@@ -545,22 +551,41 @@ Evaluation on additional UAV datasets and repeated splits would provide stronger
 
 **LVG-UAVSeg: Lightweight Vision–Language Guidance for UAV Semantic Segmentation**
 
+**Authors:** Bayarkhuu Odgarig, Yeasin Arafat (Corresponding Author), Al-Dhaibi Ammar Mohammed Abdullah, and Andre Tomas Joao.
+
+**Affiliation:** School of Computer Science and Engineering, University of Electronic Science and Technology of China (UESTC), Chengdu, China.
+
+**Conference:** 2026 23rd International Computer Conference on Wavelet Active Media Technology and Information Processing (ICCWAMTIP).
+
+**Publisher:** IEEE
+
+**Publication Status:** Published
+
+**Publication Year:** 2026
+
+**DOI:** [10.1109/ICCWAMTIP72078.2026.11769228](https://doi.org/10.1109/ICCWAMTIP72078.2026.11769228)
+
+**Paper:** [IEEE Xplore](https://ieeexplore.ieee.org/document/11769228)
+
 The work investigates whether frozen language-derived semantic information can complement a compact SegFormer-B0 backbone for UAV semantic segmentation.
 
-If you use this repository in your research, please cite the corresponding paper once the final publication information becomes available.
+If you use this repository in your research, please cite our published paper.
 
 ---
 
 ## Citation
 
-The final publication information will be added after publication.
+If you find this work useful in your research, please cite:
 
 ```bibtex
 @inproceedings{lvg_uavseg2026,
-  title  = {LVG-UAVSeg: Lightweight Vision--Language Guidance for UAV Semantic Segmentation},
-  author = {Odgarig, Bayarkhuu, Yeasin Arafat, Al-Dhaibi Ammar Mohammed Abdullah, and Joao Andre Tomas},
-  year   = {2026},
-  note   = {Publication details to be updated}
+  title     = {LVG-UAVSeg: Lightweight Vision--Language Guidance for UAV Semantic Segmentation},
+  author    = {Bayarkhuu Odgarig and Yeasin Arafat and Al-Dhaibi Ammar Mohammed Abdullah and Andre Tomas Joao},
+  booktitle = {2026 23rd International Computer Conference on Wavelet Active Media Technology and Information Processing (ICCWAMTIP)},
+  year      = {2026},
+  publisher = {IEEE},
+  doi       = {10.1109/ICCWAMTIP72078.2026.11769228},
+  url       = {https://ieeexplore.ieee.org/document/11769228}
 }
 ```
 
@@ -576,6 +601,7 @@ This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) f
 
 For questions, reproducibility issues, or bug reports, please open an issue in this GitHub repository.
 
-**Name:** Yeasin Arafat  
+**Corresponding Author:** Yeasin Arafat  
+**Affiliation:** University of Electronic Science and Technology of China (UESTC)  
 **Email:** yeasinarafat@std.uestc.edu.cn  
 **Personal Email:** rafrio99@gmail.com
